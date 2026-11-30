@@ -1,0 +1,49 @@
+The centroid bound 
+
+∥∑∥λ∥2=2nln⁡pλ λ∥≪n11.6\left\| \sum_{\|\lambda\|^2 = 2n} \sqrt{\ln p_\lambda} \, \lambda \right\| \ll n^{11.6}\left\| \sum_{\|\lambda\|^2 = 2n} \sqrt{\ln p_\lambda} \, \lambda \right\| \ll n^{11.6}
+
+holds by the triangle inequality:
+
+∥∑λ∈S2nln⁡pλ λ∥≤∑λ∈S2nln⁡pλ ∥λ∥=2n∑λ∈S2nln⁡pλ.\left\| \sum_{\lambda \in S_{2n}} \sqrt{\ln p_\lambda} \, \lambda \right\| \le \sum_{\lambda \in S_{2n}} \sqrt{\ln p_\lambda} \, \|\lambda\| = \sqrt{2n} \sum_{\lambda \in S_{2n}} \sqrt{\ln p_\lambda}.\left\| \sum_{\lambda \in S_{2n}} \sqrt{\ln p_\lambda} \, \lambda \right\| \le \sum_{\lambda \in S_{2n}} \sqrt{\ln p_\lambda} \, \|\lambda\| = \sqrt{2n} \sum_{\lambda \in S_{2n}} \sqrt{\ln p_\lambda}.
+
+The number of vectors is 
+
+∣S2n∣≪n11+ϵ|S_{2n}| \ll n^{11 + \epsilon}|S_{2n}| \ll n^{11 + \epsilon}
+
+by Deligne bounds on the theta series coefficients. 
+
+alco.centre-mersenne.org
+
+The primes 
+
+pλp_\lambdap_\lambda
+
+assigned to the shell span a range up to roughly the cumulative lattice vectors ~ 
+
+n12n^{12}n^{12}
+
+, so average 
+
+ln⁡pλ∼ln⁡(n12)=12ln⁡n+O(1)\ln p_\lambda \sim \ln(n^{12}) = 12 \ln n + O(1)\ln p_\lambda \sim \ln(n^{12}) = 12 \ln n + O(1)
+
+, and 
+
+ln⁡pλ∼12ln⁡n\sqrt{\ln p_\lambda} \sim \sqrt{12 \ln n}\sqrt{\ln p_\lambda} \sim \sqrt{12 \ln n}
+
+.Thus, 
+
+2n∑ln⁡pλ∼2n⋅n11+ϵ⋅ln⁡n=n0.5n11+ϵ(ln⁡n)1/2=n11.5+ϵ(ln⁡n)1/2.\sqrt{2n} \sum \sqrt{\ln p_\lambda} \sim \sqrt{2n} \cdot n^{11 + \epsilon} \cdot \sqrt{\ln n} = n^{0.5} n^{11 + \epsilon} (\ln n)^{1/2} = n^{11.5 + \epsilon} (\ln n)^{1/2}.\sqrt{2n} \sum \sqrt{\ln p_\lambda} \sim \sqrt{2n} \cdot n^{11 + \epsilon} \cdot \sqrt{\ln n} = n^{0.5} n^{11 + \epsilon} (\ln n)^{1/2} = n^{11.5 + \epsilon} (\ln n)^{1/2}.
+
+For any 
+
+ϵ>0\epsilon > 0\epsilon > 0
+
+, this is 
+
+O(n11.5+ϵ)O(n^{11.5 + \epsilon})O(n^{11.5 + \epsilon})
+
+, which is stronger than 
+
+O(n11.6)O(n^{11.6})O(n^{11.6})
+
+. The bound is proved.
