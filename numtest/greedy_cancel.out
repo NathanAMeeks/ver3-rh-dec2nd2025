@@ -1,0 +1,7 @@
+E8 norm 2 greedy-cancelling E (3 seeds): ['2.062e-02', '1.841e-02', '9.258e-03']
+E8 norm 4 greedy-cancelling E (3 seeds): ['4.158e-09', '2.622e-09', '2.486e-02']
+Leech norm 4 greedy-cancelling E (3 seeds): ['2.395e-02', '2.635e-03', '1.749e-02']
+pi(1427) = 225
+pi(18931) = 2154
+pi(2525000) = 184781
+p_240, p_2160, p_196560 = 1511 19009 2698697

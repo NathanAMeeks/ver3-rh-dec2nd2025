@@ -25,3 +25,14 @@ The drafts themselves say the result is conditional on those conjectures.
 A block of webpage CSS that had been appended to the Drive file is omitted from the `.tex` files and the note. It is still in the original copy.
 
 Nothing in these drafts has been refereed. No claim is made that either conjecture has been proved, or that RH follows from this work unconditionally.
+
+## Numerical test (November 29, 2026)
+
+`numtest/` is a numerical check of whether `E(n)` and `D(n)`, as defined in these drafts, track the Li coefficients `λ_n`. It is a test only. It is not a proof, and it does not make the drafts a proof of RH.
+
+What it found, candidate and unrefereed:
+
+- `D(n)` does not track `2λ_n`. On the Leech minimal shell, `D/(2λ_2)` is about `5.84×10^7`.
+- `E(n)` depends on how primes are assigned to vectors. It ranged from about `2.6×10^{-3}` to `1.2×10^8` on that shell.
+- The draft's `E(2) = 0.0864359` and the E8 energy table did not reproduce under the orders tested. The draft's described sort is not determined uniquely.
+- Scripts, outputs, and the write-up are in `numtest/`. Rerun from that folder; see `numtest/README.md`.

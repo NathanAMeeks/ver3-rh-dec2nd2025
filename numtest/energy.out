@@ -1,0 +1,104 @@
+
+== E8 norm 2 n=1 |S|=240 unweighted centroid norm=0
+  [all primes] pmax=1511 w_max=2.7056 D=2938.92 D/(2lam_n)=6.362e+04 D-2lam=2938.88
+    triangle bound on ||V||=834.297  n^6 sqrt(ln n)=0  heuristic random E ~ N*Var(w)*2n = 38.71
+    E[lex_ascending] = 834.703   ||V||=28.891
+    E[lex_descending] = 834.703   ||V||=28.891
+    E[generation_order] = 331.169   ||V||=18.198
+    E[antipodal_paired] = 0.670791   ||V||=0.81902
+    E[random x20] min/median/max = 12.6239 / 25.6517 / 54.2983
+  [odd primes] pmax=1523 w_max=2.7071 D=2952.19 D/(2lam_n)=6.391e+04 D-2lam=2952.15
+    triangle bound on ||V||=836.948  n^6 sqrt(ln n)=0  heuristic random E ~ N*Var(w)*2n = 33.52
+    E[lex_ascending] = 755.732   ||V||=27.491
+    E[lex_descending] = 755.732   ||V||=27.491
+    E[generation_order] = 288.346   ||V||=16.981
+    E[antipodal_paired] = 0.78652   ||V||=0.88686
+    E[random x20] min/median/max = 11.0648 / 23.2574 / 46.1709
+
+== E8 norm 4 n=2 |S|=2160 unweighted centroid norm=0
+  [all primes] pmax=19009 w_max=3.1389 D=75190.6 D/(2lam_n)=4.071e+05 D-2lam=75190.4
+    triangle bound on ||V||=12708.2  n^6 sqrt(ln n)=53.28  heuristic random E ~ N*Var(w)*2n = 422.4
+    E[lex_ascending] = 81467.5   ||V||=285.43
+    E[lex_descending] = 81467.5   ||V||=285.43
+    E[generation_order] = 33372.5   ||V||=182.68
+    E[antipodal_paired] = 2.70228   ||V||=1.6439
+    E[random x20] min/median/max = 103.661 / 377.333 / 1117.56
+  [odd primes] pmax=19013 w_max=3.1389 D=75227.3 D/(2lam_n)=4.073e+05 D-2lam=75227.1
+    triangle bound on ||V||=12712.9  n^6 sqrt(ln n)=53.28  heuristic random E ~ N*Var(w)*2n = 404.7
+    E[lex_ascending] = 79773.5   ||V||=282.44
+    E[lex_descending] = 79773.5   ||V||=282.44
+    E[generation_order] = 32432.8   ||V||=180.09
+    E[antipodal_paired] = 3.04638   ||V||=1.7454
+    E[random x20] min/median/max = 100.709 / 358.66 / 1080.41
+
+== E8 norm 6 n=3 |S|=6720 unweighted centroid norm=0
+  [all primes] pmax=67453 w_max=3.3345 D=402905 D/(2lam_n)=9.702e+05 D-2lam=402905
+    triangle bound on ||V||=51931.5  n^6 sqrt(ln n)=764.1  heuristic random E ~ N*Var(w)*2n = 1583
+    E[lex_ascending] = 965807   ||V||=982.75
+    E[lex_descending] = 965807   ||V||=982.75
+    E[generation_order] = 364609   ||V||=603.83
+    E[antipodal_paired] = 5.22686   ||V||=2.2862
+    E[random x20] min/median/max = 357.934 / 1122.82 / 2765.72
+  [odd primes] pmax=67477 w_max=3.3346 D=402968 D/(2lam_n)=9.704e+05 D-2lam=402968
+    triangle bound on ||V||=51937.7  n^6 sqrt(ln n)=764.1  heuristic random E ~ N*Var(w)*2n = 1551
+    E[lex_ascending] = 957512   ||V||=978.53
+    E[lex_descending] = 957512   ||V||=978.53
+    E[generation_order] = 359765   ||V||=599.8
+    E[antipodal_paired] = 5.82061   ||V||=2.4126
+    E[random x20] min/median/max = 348.658 / 1097.22 / 2704.93
+
+== E8 norm 8 n=4 |S|=17520 unweighted centroid norm=0
+  [all primes] pmax=194267 w_max=3.4896 D=1.5509e+06 D/(2lam_n)=2.103e+06 D-2lam=1.5509e+06
+    triangle bound on ||V||=164589  n^6 sqrt(ln n)=4823  heuristic random E ~ N*Var(w)*2n = 4693
+    E[lex_ascending] = 7.57419e+06   ||V||=2752.1
+    E[lex_descending] = 7.57419e+06   ||V||=2752.1
+    E[generation_order] = 3.12365e+06   ||V||=1767.4
+    E[antipodal_paired] = 8.39982   ||V||=2.8982
+    E[random x20] min/median/max = 1268.06 / 4079.02 / 9859.68
+  [odd primes] pmax=194269 w_max=3.4896 D=1.55099e+06 D/(2lam_n)=2.103e+06 D-2lam=1.55099e+06
+    triangle bound on ||V||=164596  n^6 sqrt(ln n)=4823  heuristic random E ~ N*Var(w)*2n = 4644
+    E[lex_ascending] = 7.54411e+06   ||V||=2746.7
+    E[lex_descending] = 7.54411e+06   ||V||=2746.7
+    E[generation_order] = 3.10638e+06   ||V||=1762.5
+    E[antipodal_paired] = 9.33537   ||V||=3.0554
+    E[random x20] min/median/max = 1272.92 / 4032.24 / 9731.47
+
+== E8 norm 10 n=5 |S|=30240 unweighted centroid norm=0
+  [all primes] pmax=353341 w_max=3.5742 D=3.52913e+06 D/(2lam_n)=3.066e+06 D-2lam=3.52913e+06
+    triangle bound on ||V||=326249  n^6 sqrt(ln n)=1.982e+04  heuristic random E ~ N*Var(w)*2n = 9336
+    E[lex_ascending] = 2.61879e+07   ||V||=5117.4
+    E[lex_descending] = 2.61879e+07   ||V||=5117.4
+    E[generation_order] = 9.64459e+06   ||V||=3105.6
+    E[antipodal_paired] = 11.7237   ||V||=3.424
+    E[random x20] min/median/max = 3723.93 / 10776.6 / 18638.7
+  [odd primes] pmax=353359 w_max=3.5742 D=3.52925e+06 D/(2lam_n)=3.066e+06 D-2lam=3.52925e+06
+    triangle bound on ||V||=326258  n^6 sqrt(ln n)=1.982e+04  heuristic random E ~ N*Var(w)*2n = 9270
+    E[lex_ascending] = 2.61215e+07   ||V||=5110.9
+    E[lex_descending] = 2.61215e+07   ||V||=5110.9
+    E[generation_order] = 9.60748e+06   ||V||=3099.6
+    E[antipodal_paired] = 12.9168   ||V||=3.594
+    E[random x20] min/median/max = 3617.71 / 10679.3 / 18442.4
+
+== Leech norm 4 (min shell) n=2 |S|=196560 unweighted centroid norm=0
+  [all primes] pmax=2698697 w_max=3.8482 D=1.07882e+07 D/(2lam_n)=5.841e+07 D-2lam=1.07882e+07
+    triangle bound on ||V||=1.45491e+06  n^6 sqrt(ln n)=53.28  heuristic random E ~ N*Var(w)*2n = 1.917e+04
+    E[lex_ascending] = 1.20919e+08   ||V||=10996
+    E[lex_descending] = 1.20919e+08   ||V||=10996
+    E[generation_order] = 1428.59   ||V||=37.797
+    E[draft_proxy_type123_tiebreak_lex] = 3.81128e+07   ||V||=6173.6
+    E[draft_proxy_type123_tiebreak_revlex] = 3.81128e+07   ||V||=6173.6
+    E[draft_proxy_type123_tiebreak_signs_then_lex] = 3.7172e+07   ||V||=6096.9
+    E[draft_proxy_type321_tiebreak_lex] = 4.5239e+07   ||V||=6726
+    E[antipodal_paired] = 3.19795   ||V||=1.7883
+    E[random x20] min/median/max = 13590.7 / 17077.9 / 27347.8
+  [odd primes] pmax=2698721 w_max=3.8482 D=1.07883e+07 D/(2lam_n)=5.841e+07 D-2lam=1.07883e+07
+    triangle bound on ||V||=1.45492e+06  n^6 sqrt(ln n)=53.28  heuristic random E ~ N*Var(w)*2n = 1.914e+04
+    E[lex_ascending] = 1.20845e+08   ||V||=10993
+    E[lex_descending] = 1.20845e+08   ||V||=10993
+    E[generation_order] = 1409.02   ||V||=37.537
+    E[draft_proxy_type123_tiebreak_lex] = 3.80812e+07   ||V||=6171
+    E[draft_proxy_type123_tiebreak_revlex] = 3.80812e+07   ||V||=6171
+    E[draft_proxy_type123_tiebreak_signs_then_lex] = 3.71535e+07   ||V||=6095.4
+    E[draft_proxy_type321_tiebreak_lex] = 4.51997e+07   ||V||=6723.1
+    E[antipodal_paired] = 3.52566   ||V||=1.8777
+    E[random x20] min/median/max = 13632.6 / 17019.9 / 27279.2

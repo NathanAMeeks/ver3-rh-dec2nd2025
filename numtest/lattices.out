@@ -1,0 +1,11 @@
+Leech min shell count 196560 types [ 1104 97152 98304] norms(actual) set {4.0}
+unweighted centroid (actual coords): 0.0
+sample inner products /8 values: [-4, -2, -1, 0, 1, 2, 4]
+det of generated lattice (scaled coords): 68719476736  8^12 = 68719476736  => Gram det (actual) = 1
+basis . all min vectors == 0 mod 8: integral lattice; min norm 4 (no norm-2: Leech has none, checked count of norm-2 below)
+norm-2 candidates tested: 170064 lattice members: 0
+E8 norm 2 count 240 centroid [0, 0]
+E8 norm 4 count 2160 centroid [0, 0]
+E8 norm 6 count 6720 centroid [0, 0]
+E8 norm 8 count 17520 centroid [0, 0]
+E8 norm 10 count 30240 centroid [0, 0]
